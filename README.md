@@ -67,4 +67,4 @@ Library `scikit-learn` dan `xgboost` sebaiknya memakai versi yang sama dengan Go
 
 ## Deployment
 
-Aplikasi di-deploy menggunakan [Vercel](https://vercel.com) dan dapat diakses di https://mealmetrics-omega.vercel.app/.
+Aplikasi di-deploy menggunakan [Vercel](https://vercel.com) dan dapat diakses di https://mealmetricss.vercel.app/
