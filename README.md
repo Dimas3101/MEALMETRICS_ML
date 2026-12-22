@@ -68,5 +68,5 @@ Library `scikit-learn` dan `xgboost` sebaiknya memakai versi yang sama dengan Go
 ## Deployment
 
 Aplikasi di-deploy menggunakan [Vercel](https://vercel.com) dan dapat diakses di https://mealmetricss.vercel.app/
-LINK COLAB colab.research.google.com/drive/1vCOUPx5wXrnC0T8H6ZcEJuoHGR65z7aT
+LINK COLAB https://colab.research.google.com/drive/1vCOUPx5wXrnC0T8H6ZcEJuoHGR65z7aT
 
